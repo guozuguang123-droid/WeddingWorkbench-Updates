@@ -3,23 +3,20 @@
     <channel>
         <title>婚礼工作站</title>
         <item>
-            <title>3.6.10</title>
-            <pubDate>Tue, 10 Nov 2026 17:58:57 +0800</pubDate>
+            <title>3.6.11</title>
+            <pubDate>Sat, 28 Nov 2026 16:45:55 +0800</pubDate>
             <sparkle:channel>stable</sparkle:channel>
-            <sparkle:version>3.6.10</sparkle:version>
-            <sparkle:shortVersionString>3.6.10</sparkle:shortVersionString>
+            <sparkle:version>3.6.11</sparkle:version>
+            <sparkle:shortVersionString>3.6.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text">婚礼工作站 3.6.10
+            <description sparkle:format="plain-text">### 照片筛选
 
-- 照片筛选中的比例标题改为“重复照片筛选比例”。
-- 筛选比例支持 0%–100%，每档 10%。0% 不自动筛除重复照片；100% 仍每组至少保留一张。
-- 修复保存 0% 后重新打开工作区被改为 10% 的问题。
-- 人工保留与人工淘汰的结果保持不变。
-
-支持 Apple Silicon，macOS 14.0 及以上。真实界面、在线升级安装与其他设备安装待用户测试。
+- JPG 导出进度显示在照片筛选页左上角，和导入处理进度使用同一个位置。
+- 导出过程中可以切换到婚礼组图或快速锁片，继续组图、导出组图或锁定照片。
+- 导出完成后，回到照片筛选即可查看成功与失败张数，并打开本批导出文件夹。
 </description>
-            <enclosure url="https://github.com/guozuguang123-droid/WeddingWorkbench-Updates/releases/download/v3.6.10/WeddingWorkbench-3.6.10-macOS-arm64.zip" length="99507519" type="application/octet-stream" sparkle:edSignature="mZbyrANSTOmU0/a0uj8FMsSiWc0qCjdeMWGUqJ85ZNhxuQZKJYbe8P+LfNc+o9+JBO5YuySnfM2dGBgPviyCAA==" />
+            <enclosure url="https://github.com/guozuguang123-droid/WeddingWorkbench-Updates/releases/download/v3.6.11/WeddingWorkbench-3.6.11-macOS-arm64.zip" length="99523049" type="application/octet-stream" sparkle:edSignature="mO0JG4A+/zqKUPMj+/pNOvQZPR1+PRL4rqNI3UfKmjBvgxaYmmWoPZCQaFy/LoGIl8rtJUSuI+++/a5aMnPfDg==" />
         </item>
     </channel>
 </rss>
